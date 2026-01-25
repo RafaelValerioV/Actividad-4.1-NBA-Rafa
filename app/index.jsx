@@ -46,6 +46,7 @@ export default function PantallaSeleccion() {
     const equipoDer = equipos[equipoDerecha];
 
     return (
+        // Uso SafeAreaView porque añade padding automático (al menos en iOS)
         <SafeAreaView style={estilos.contenedor}>
             <Text style={estilos.titulo}>SELECCIONA TU EQUIPO</Text>
 
